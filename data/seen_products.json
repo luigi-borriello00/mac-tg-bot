@@ -9,11 +9,11 @@
       "storage_gb": 1024,
       "price": 1409.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/g15z3t/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8%E2%80%91core-cpu-and-10%E2%80%91core-gpu-starlight?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/g15z3t/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8%E2%80%91core-cpu-and-10%E2%80%91core-gpu-starlight?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:58:49.801756+00:00"
+      "scraped_at": "2026-12-20T21:12:24.927770+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "a5853bfcd3b6b0ba": {
     "product": {
@@ -25,11 +25,11 @@
       "storage_gb": 1024,
       "price": 1409.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/g1613t/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/g1613t/a/refurbished-13-inch-macbook-air-apple-m2-chip-with-8%E2%80%91core-cpu-and-10%E2%80%91core-gpu-midnight?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:58:52.680098+00:00"
+      "scraped_at": "2026-12-20T21:12:27.495197+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "fcc5ed3a5fde5dae": {
     "product": {
@@ -41,11 +41,11 @@
       "storage_gb": 512,
       "price": 3139.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/fx2y3t/a/macbook-pro-16-ricondizionato-con-chip-apple-m4-pro-cpu-14%E2%80%91core-e-gpu-20%E2%80%91core-nero-siderale?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/fx2y3t/a/macbook-pro-16-ricondizionato-con-chip-apple-m4-pro-cpu-14%E2%80%91core-e-gpu-20%E2%80%91core-nero-siderale?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:58:55.151193+00:00"
+      "scraped_at": "2026-12-20T21:12:30.104062+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "e694aca916c3c6b9": {
     "product": {
@@ -57,11 +57,11 @@
       "storage_gb": 1024,
       "price": 3549.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/fx2g3t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Max-CPU-14%E2%80%91core-e-GPU-32%E2%80%91core-Argento?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/fx2g3t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Max-CPU-14%E2%80%91core-e-GPU-32%E2%80%91core-Argento?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:58:58.030382+00:00"
+      "scraped_at": "2026-12-20T21:12:32.789294+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "9392186fdeb84b04": {
     "product": {
@@ -73,11 +73,11 @@
       "storage_gb": 2048,
       "price": 3789.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/g1ff9t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Pro-CPU-14%E2%80%91core-e-GPU-20%E2%80%91core-display-con-nanotexture-Nero-siderale?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/g1ff9t/a/MacBook-Pro-14-ricondizionato-con-chip-Apple-M4-Pro-CPU-14%E2%80%91core-e-GPU-20%E2%80%91core-display-con-nanotexture-Nero-siderale?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:00.682947+00:00"
+      "scraped_at": "2026-12-20T21:12:35.412626+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "d21e7f965896d4d5": {
     "product": {
@@ -89,11 +89,11 @@
       "storage_gb": 1024,
       "price": 3819.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/fx303t/a/MacBook-Pro-16-ricondizionato-con-chip-Apple-M4-Max-CPU-14%E2%80%91core-e-GPU-32%E2%80%91core-Nero-siderale?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/fx303t/a/MacBook-Pro-16-ricondizionato-con-chip-Apple-M4-Max-CPU-14%E2%80%91core-e-GPU-32%E2%80%91core-Nero-siderale?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:03.166353+00:00"
+      "scraped_at": "2026-12-20T21:12:38.162644+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "55a5d38dfcafea0a": {
     "product": {
@@ -105,11 +105,11 @@
       "storage_gb": 1024,
       "price": 4339.0,
       "currency": "EUR",
-      "url": "https://www.apple.com/it/shop/product/fx2w3t/a/MacBook-Pro-16-ricondizionato-con-chip-Apple-M4-Max-CPU-16%E2%80%91core-e-GPU-40%E2%80%91core-Argento?fnode=1860e707f75da0e325918f5c90d839c23577f42dc3b5377f5427cef14bcabb9895dad7a1468600ca43527e074e0754b8e952a53310df6b702bdd8cd0f9f854a33e83f8c06c59f25963c1bb329fb9ca05",
+      "url": "https://www.apple.com/it/shop/product/fx2w3t/a/MacBook-Pro-16-ricondizionato-con-chip-Apple-M4-Max-CPU-16%E2%80%91core-e-GPU-40%E2%80%91core-Argento?fnode=3519cdbc2350d0bf46cb549ad6ec2504ed9bf57dc1c51448f1ee0c3073a5a2796d175172dd3bf6b69917350526e9ec85dff332fa1237c60df50ed539877b44e4bfea3512bf330ae8edc2470dba224ac6",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:05.941825+00:00"
+      "scraped_at": "2026-12-20T21:12:40.912642+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "000fd4f2673ee65c": {
     "product": {
@@ -123,9 +123,9 @@
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-air-m1-2020/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.391999+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319023+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "c1c3a8021e73689c": {
     "product": {
@@ -139,9 +139,9 @@
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-pro-2021-m1-16-2/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392024+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319056+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "6614c9b307e55340": {
     "product": {
@@ -151,13 +151,13 @@
       "chip": "M1",
       "ram_gb": 16,
       "storage_gb": 512,
-      "price": 912.99,
+      "price": 922.99,
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-pro-2021-m1-14/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392036+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319076+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "61592a1ce943796b": {
     "product": {
@@ -171,9 +171,9 @@
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-air-m2-2022/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392043+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319089+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "dbe2abb980e38ee9": {
     "product": {
@@ -187,9 +187,9 @@
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-pro-2023-m2-14/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392054+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319106+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "7241dcf77905bcb1": {
     "product": {
@@ -203,9 +203,9 @@
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/fair-apple-macbook-air-m1-2020/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392060+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319117+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   },
   "8c556a7444b90562": {
     "product": {
@@ -215,12 +215,12 @@
       "chip": "M4",
       "ram_gb": 16,
       "storage_gb": 256,
-      "price": 1362.09,
+      "price": 1350.09,
       "currency": "EUR",
       "url": "https://www.refurbed.it/p/apple-macbook-air-m4-2025-15/",
       "condition": "refurbished",
-      "scraped_at": "2026-12-20T16:59:17.392075+00:00"
+      "scraped_at": "2026-12-20T21:12:50.319139+00:00"
     },
-    "last_seen": "2026-12-20T16:59:17.922647+00:00"
+    "last_seen": "2026-12-20T21:12:50.688804+00:00"
   }
 }
